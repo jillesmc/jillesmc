@@ -18,9 +18,9 @@ the content stays where it belongs.
 ## Open source
 
 <!-- oss starts -->
+- `2026-11-28` **[compozy/compozy](https://github.com/compozy/compozy)** — [Daemon self-restart under compozy service leaves the unit dead and its replacement unsupervised](https://github.com/compozy/compozy/issues/2073) <sub>issue, open</sub>
+- `2026-11-28` **[compozy/compozy](https://github.com/compozy/compozy)** — [compozy service install fails over an existing compozy.service that is not 0600](https://github.com/compozy/compozy/issues/2072) <sub>issue, open</sub>
 - `2026-11-27` **[compozy/compozy](https://github.com/compozy/compozy)** — [fix: resume always-on mains after a restart when their last turn was a peer reply](https://github.com/compozy/compozy/pull/2033) <sub>PR, merged</sub>
-- `2026-11-27` **[compozy/compozy](https://github.com/compozy/compozy)** — [Always-on mains never resume after a daemon restart when their last turn was a reply-watch inp…](https://github.com/compozy/compozy/issues/2032) <sub>issue, closed</sub>
-- `2026-11-26` **[compozy/compozy](https://github.com/compozy/compozy)** — [fix: request resource-advertised offline_access and accept narrower MCP OAuth grants](https://github.com/compozy/compozy/pull/2008) <sub>PR, merged</sub>
 <!-- oss ends -->
 
 ## Contributions
