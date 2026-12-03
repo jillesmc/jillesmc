@@ -18,9 +18,9 @@ the content stays where it belongs.
 ## Open source
 
 <!-- oss starts -->
-- `2026-12-01` **[compozy/compozy](https://github.com/compozy/compozy)** — [feat: add a CompozyOS time zone setting and give agents a local clock](https://github.com/compozy/compozy/pull/2128) <sub>PR, open</sub>
-- `2026-12-01` **[compozy/compozy](https://github.com/compozy/compozy)** — [MCP OAuth refresh failures hide the token endpoint's HTTP status and error code](https://github.com/compozy/compozy/issues/2127) <sub>issue, open</sub>
-- `2026-12-01` **[compozy/compozy](https://github.com/compozy/compozy)** — [Agents report times in UTC: add a global time zone setting and expose it to agents](https://github.com/compozy/compozy/issues/2126) <sub>issue, open</sub>
+- `2026-12-02` **[compozy/compozy](https://github.com/compozy/compozy)** — [Notify the operator once when an MCP server's OAuth sign-in ends](https://github.com/compozy/compozy/issues/2141) <sub>issue, open</sub>
+- `2026-12-02` **[compozy/compozy](https://github.com/compozy/compozy)** — [fix: stop retrying ended MCP OAuth grants and show why sign-in ended](https://github.com/compozy/compozy/pull/2140) <sub>PR, open</sub>
+- `2026-12-02` **[compozy/compozy](https://github.com/compozy/compozy)** — [feat: show where pinned sessions live and add a Pinned shelf](https://github.com/compozy/compozy/pull/2137) <sub>PR, open</sub>
 <!-- oss ends -->
 
 ## Contributions
