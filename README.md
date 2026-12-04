@@ -19,8 +19,8 @@ the content stays where it belongs.
 
 <!-- oss starts -->
 - `2026-12-02` **[compozy/compozy](https://github.com/compozy/compozy)** — [Notify the operator once when an MCP server's OAuth sign-in ends](https://github.com/compozy/compozy/issues/2141) <sub>issue, open</sub>
-- `2026-12-02` **[compozy/compozy](https://github.com/compozy/compozy)** — [fix: stop retrying ended MCP OAuth grants and show why sign-in ended](https://github.com/compozy/compozy/pull/2140) <sub>PR, open</sub>
-- `2026-12-02` **[compozy/compozy](https://github.com/compozy/compozy)** — [feat: show where pinned sessions live and add a Pinned shelf](https://github.com/compozy/compozy/pull/2137) <sub>PR, open</sub>
+- `2026-12-02` **[compozy/compozy](https://github.com/compozy/compozy)** — [fix: stop retrying ended MCP OAuth grants and show why sign-in ended](https://github.com/compozy/compozy/pull/2140) <sub>PR, merged</sub>
+- `2026-12-02` **[compozy/compozy](https://github.com/compozy/compozy)** — [feat: show where pinned sessions live and add a Pinned shelf](https://github.com/compozy/compozy/pull/2137) <sub>PR, merged</sub>
 <!-- oss ends -->
 
 ## Contributions
